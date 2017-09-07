@@ -1,0 +1,1 @@
+**Gerrymandering** is significant. However, it is not generally that satisfying. It is odd to be affected by this minor of a system.
