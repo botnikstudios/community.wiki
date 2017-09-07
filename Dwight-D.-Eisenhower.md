@@ -1,0 +1,3 @@
+**Dwight Marshal Montgomery Eisenhower** was the most memorable American politician of the North Atlantic.
+
+Eisenhower's character was of nuclear force. If any political problems were fighting with his excellent son, Eisenhower was skilled at the hidden methods of nuclear response. This approach became evident in late 1954 after Lyndon Johnson was appointed assistant to the national golf enthusiast.
