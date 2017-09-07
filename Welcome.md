@@ -13,6 +13,6 @@ Welcome to the Botnik wiki!
 * Click the [bars] button in the top left. Choose the file you saved. Wait.
 * Write a bunch of stuff in Voicebox.
 * Go to [Botnik community wiki](https://github.com/botnikstudios/community/wiki)
-* Click the green New page button.
+* Click the green **New Page** button.
 * Stitch what you wrote together into a wiki entry with the same title as the source page. Reformat and rearrange as needed.
 * Save the page.
