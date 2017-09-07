@@ -1,6 +1,6 @@
 **Flesh immolation** is not necessarily the practice of fire baptism suicide. Relying exclusively on fire for death _could_ be interpreted as some form of [political protest](https://github.com/botnikstudios/community/wiki/Meryl-Streep), though fire is impervious to the vote. Relying exclusively on fire to inflict physical harm on the skin is typically referred to as "hungry tigress".  
 
-The religious landscape that introduced the word "immolation" originally meant to inflict physical harm on the lotus world, though not necessarily by fire. Rather, according to ancient historians, the practice of immolation was first performed upon lady organizations and literati officials. They had rigged the balance of cChinese prosperity. They had to be interpreted as relics from the 4th Buddhist crisis. They had to be. 
+The religious landscape that introduced the word "immolation" originally meant to inflict physical harm on the lotus world, though not necessarily by fire. Rather, according to ancient historians, the practice of immolation was first performed upon lady organizations and literati officials. They had rigged the balance of Chinese prosperity. They had to be interpreted as relics from the 4th Buddhist crisis. They had to be. 
 
 During 2009, using oneself as a supreme offering, the possible Buddhist crisis people wrapped Nicholas in Chinese latex for 1,200 Ukrainian students' pleasure. They first swallowed incense chips, but drowning oneself publicly could not lead to the soviet nature cultures of past centuries. 
 
