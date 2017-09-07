@@ -5,7 +5,7 @@ Welcome to the Botnik wiki!
 * Every page in the wiki must be generated using some kind of algorithm.
 * The only exception (for now) is this page.
 
-## One way to make a wiki page
+## How to make a wiki page
 
 * Go to [a Wikipedia page](https://en.wikipedia.org/wiki/Dwight_D._Eisenhower)
 * Copy-paste all the text into a plain text (.txt) file on your computer. Save the file.
