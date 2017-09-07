@@ -7,6 +7,8 @@ Welcome to the Botnik wiki!
 
 ## How to make a wiki page
 
+Here's one way to make a botnik wiki page:
+
 * Go to [a Wikipedia page](https://en.wikipedia.org/wiki/Dwight_D._Eisenhower)
 * Copy-paste all the text into a plain text (.txt) file on your computer. Save the file.
 * Open [Voicebox](http://apps.botnik.org:5555/voicebox/).
