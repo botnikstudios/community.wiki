@@ -5,7 +5,7 @@ Welcome to the Botnik wiki!
 * Every page in the wiki must be generated using some kind of algorithm.
 * The only exception (for now) is this page.
 
-# How to make a Botnik wiki page with Voicebox
+# One way to make a Botnik wiki page with Voicebox
 
 * Go to [a Wikipedia page](https://en.wikipedia.org/wiki/Dwight_D._Eisenhower)
 * Copy-paste all the text into a plain text (.txt) file on your computer. Save the file.
@@ -14,5 +14,5 @@ Welcome to the Botnik wiki!
 * Write a bunch of stuff in Voicebox.
 * Go to [Botnik community wiki](https://github.com/botnikstudios/community/wiki)
 * Click the green New page button.
-* Stitch what you wrote together into a wiki entry. Reformat and rearrange as needed.
+* Stitch what you wrote together into a wiki entry with the same title as the source page. Reformat and rearrange as needed.
 * Save the page.
