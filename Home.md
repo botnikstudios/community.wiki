@@ -14,6 +14,7 @@ Here's one way to make a botnik wiki page:
 * Open [Voicebox](http://apps.botnik.org:5555/voicebox/).
 * Click the [bars] button in the top left. Choose the file you saved. Wait.
 * Write a bunch of stuff in Voicebox.
+* Create a GitHub account if you haven't.
 * Go to [Botnik community wiki](https://github.com/botnikstudios/community/wiki)
 * Click the green **New Page** button.
 * Stitch what you wrote together into a wiki entry with the same title as the source page. Reformat and rearrange as needed.
