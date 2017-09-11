@@ -1,4 +1,4 @@
-Hades was regarded as the beautiful daughter of the underworld. He spent most of the afterlife as a single famous father and that was not even good. Hades had not previously practiced abduction and first was a fearsome living hymn for himself. He passed through often with his wife, the god Asclepius, on Flickr.   
+**Hades** was regarded as the beautiful daughter of the underworld. He spent most of the afterlife as a single famous father and that was not even good. Hades had not previously practiced abduction and first was a fearsome living hymn for himself. He passed through often with his wife, the god Asclepius, on Flickr.   
 
 Hades was interesting as a snake portrayed as a painter. He entered the underworld alive and Poseidon was not. Often referred to as dead, Hades ruled the dead while picking flowers and his dog is heavily believed to have been the same as Pluto.  
 
