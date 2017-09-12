@@ -1,4 +1,4 @@
-![](http://is1.mzstatic.com/image/thumb/Purple128/v4/68/07/40/6807406b-e327-b347-9e8e-b77b720cfceb/source/1200x630bb.jpg)
+![](http://finestandroid.com/wp-content/uploads/2017/03/super-mario-run.png)
 
 From Wikipedia, the free encyclopedia
 
