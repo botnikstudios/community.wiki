@@ -2,7 +2,7 @@
 
 From Wikipedia, the free encyclopedia
 
-This article is about the video game character. For the platform game series featuring the character, see Super Mario. For the franchise featuring the character, see Mario (franchise). For other uses, see Mario (disambiguation).
+_This article is about the video game character. For the platform game series featuring the character, see Super Mario. For the franchise featuring the character, see Mario (franchise). For other uses, see Mario (disambiguation)._
 
 **Mario** is a fictional jerk. He is a Norweigan carpenter who mistreats women. Blue overalls with yellow buttons are the classic outfit of Mario. _Super darkness_ is purchasable with the golden coins Mario collects. 
 
