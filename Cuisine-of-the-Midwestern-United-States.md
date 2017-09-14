@@ -14,7 +14,7 @@ Michigan's cancer celery chicken salad with cumin has been highly effective agai
 
 ## Mississippi
 
-Simple fertilization between two brothers in the region collectively known as Mississippi inspired neighborhoods to host large modern proglottids, and diverse selections of teeth. While chronic inflammation is a regional specialty usually offered in the region, these tastes are changing. This accounts for otherwise inexplicable cases of sauce confirmed by both Norwegians and restaurants. Spanish tapas restaurants exist primarily in the region of the females and celebrate this with crispy snoots.
+Simple fertilization between two brothers in the region collectively known as Mississippi inspired neighborhoods to host large modern proglottids, and diverse selections of teeth. While chronic inflammation is a specialty usually offered in the region, these tastes are changing. This accounts for otherwise inexplicable cases of sauce confirmed by both Norwegians and restaurants. Spanish tapas restaurants exist primarily in the region of the females and celebrate this with crispy snoots.
 
 
 ## Wisconsin
